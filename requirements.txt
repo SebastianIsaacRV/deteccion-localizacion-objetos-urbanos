@@ -1,0 +1,17 @@
+# Full ML stack for running the notebook / training (mirrors the "ml" and
+# "notebook" extras in pyproject.toml). For development tooling use:
+#     pip install -e ".[dev]"
+# or install everything with:
+#     pip install -e ".[ml,notebook,dev]"
+
+ultralytics>=8.1,<9
+roboflow>=1.1
+albumentations>=1.4,<2   # 2.x removes ShiftScaleRotate used by the notebook
+opencv-python>=4.8
+torch>=2.1
+torchvision>=0.16
+pandas>=2.0
+matplotlib>=3.7
+numpy>=1.24
+jupyterlab>=4.0
+ipykernel>=6.0
