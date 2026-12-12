@@ -1,11 +1,19 @@
-path: /tesiComputerVisionDatasetV1-1
+# Ultralytics YOLO dataset configuration.
+#
+# Paths are RELATIVE to `path` (the dataset root), which in turn is resolved
+# relative to the directory you launch training from. Run training from the
+# repository root so that `tesiComputerVisionDatasetV1-1/` is found next to
+# this file. (Previously these were absolute paths rooted at "/", which only
+# worked in the original Colab setup and broke portability.)
+
+path: tesiComputerVisionDatasetV1-1
 
 train:
-  - /tesiComputerVisionDatasetV1-1/train/images
-  - /tesiComputerVisionDatasetV1-1/train_DA/images_DA
-  - /tesiComputerVisionDatasetV1-1/train/images_OS
+  - train/images
+  - train_DA/images_DA
+  - train/images_OS
 
-val: /tesiComputerVisionDatasetV1-1/valid/images
+val: valid/images
 
 nc: 5
 
