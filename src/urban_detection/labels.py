@@ -57,7 +57,7 @@ def save_yolo_labels(path: Path | str, boxes: list[BBox], class_ids: list[int]) 
         class_ids: Class id for each box, in the same order as ``boxes``.
     """
     with open(path, "w", encoding="utf-8") as handle:
-        for cls, box in zip(class_ids, boxes):
+        for cls, box in zip(class_ids, boxes, strict=False):
             handle.write(f"{cls} {' '.join(map(str, box))}\n")
 
 

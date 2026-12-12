@@ -41,9 +41,7 @@ def is_valid_image(
 
     if not class_set.issubset(minority):
         return False
-    if class_set & majority:
-        return False
-    return True
+    return not (class_set & majority)
 
 
 def should_duplicate(
