@@ -97,5 +97,40 @@ Además, tres decisiones que afectan el plan (puedes responderlas junto con lo a
 
 ---
 
-**Fase 1 completada. Espero tu aprobación** (del plan completo o de las partes que elijas) antes de
-tocar cualquier archivo del proyecto en la Fase 2.
+## Decisiones del autor (aprobadas)
+
+- **Audiencia:** reclutadores · **Idioma docs:** inglés · **Visibilidad:** público ·
+  **Licencia:** sin licencia OSS / uso académico.
+- **Pesos `.pt`:** se conservan versionados.
+- **`runs/`:** movidos a `docs/results/` como resultados del proyecto.
+- **Bugs #5 y #13:** autorizada su corrección.
+- **Rama:** por restricción del entorno, el trabajo se hizo en
+  `claude/quirky-ride-yfmfxu` (no en `chore/professionalize`).
+
+## Resultado (Fase 2 ejecutada)
+
+Todos los hallazgos accionables fueron atendidos. El comportamiento de ML (notebook y modelo)
+no se modificó.
+
+| # Hallazgo | Estado | Commit |
+|---|---|---|
+| 1 deps sin versión | ✅ Resuelto (pyproject + requirements con rangos) | `build:` |
+| 2 pesos `.pt` pesados | ↔️ Conservados por decisión del autor | — |
+| 3 sin pruebas | ✅ 32 tests, ~97% cobertura | `test:` |
+| 4 regla `.gitignore` del dataset | ✅ Corregida | `chore:` |
+| 5 rutas absolutas en `dataModel.yaml` | ✅ Corregidas (relativas) | `fix:` |
+| 6 acople a Colab | ✅ Documentado; lógica pura en `src/` | `refactor:`/`docs:` |
+| 7 `requiremets.txt` typo | ✅ Renombrado a `requirements.txt` | `build:` |
+| 8 sin estructura estándar | ✅ `src/`, `tests/`, `notebooks/`, `docs/` | `refactor:` |
+| 9 sin CI / pre-commit | ✅ Añadidos | `ci:` |
+| 10 ruta personal en notebook | ⚠️ Reportado; notebook intacto (no editable) | — |
+| 11 `runs/` versionado | ✅ Movido a `docs/results/` | `refactor:` |
+| 12 `LICENSE` inexistente | ✅ Creado (académico) | `docs:` |
+| 13 matriz de confusión del README | ✅ Corregida (fila `pedestrian`) | `docs:` |
+| 14 faltan CHANGELOG/data docs/etc. | ✅ Añadidos | `docs:` |
+| 15 detalles menores en notebook | ⚠️ Reportado; solo se corrigieron en la copia de `src/` | — |
+
+**Pendientes / acciones manuales recomendadas** (ver reporte final en el chat):
+rotación de credenciales no aplica (no hubo secretos reales); limpiar la ruta personal del
+notebook es decisión del autor; completar el `TODO` de autor (nombre/enlaces) en el README;
+configurar descripción, *topics* y protección de rama en GitHub.
