@@ -123,7 +123,7 @@ no se modificó.
 | 7 `requiremets.txt` typo | ✅ Renombrado a `requirements.txt` | `build:` |
 | 8 sin estructura estándar | ✅ `src/`, `tests/`, `notebooks/`, `docs/` | `refactor:` |
 | 9 sin CI / pre-commit | ✅ Añadidos | `ci:` |
-| 10 ruta personal en notebook | ⚠️ Reportado; notebook intacto (no editable) | — |
+| 10 ruta personal en notebook | ✅ Resuelto (autorizado): prefijo personal de Drive eliminado en la celda 22; outputs intactos | `fix(security):` |
 | 11 `runs/` versionado | ✅ Movido a `docs/results/` | `refactor:` |
 | 12 `LICENSE` inexistente | ✅ Creado (académico) | `docs:` |
 | 13 matriz de confusión del README | ✅ Corregida (fila `pedestrian`) | `docs:` |
@@ -131,6 +131,7 @@ no se modificó.
 | 15 detalles menores en notebook | ⚠️ Reportado; solo se corrigieron en la copia de `src/` | — |
 
 **Pendientes / acciones manuales recomendadas** (ver reporte final en el chat):
-rotación de credenciales no aplica (no hubo secretos reales); limpiar la ruta personal del
-notebook es decisión del autor; completar el `TODO` de autor (nombre/enlaces) en el README;
-configurar descripción, *topics* y protección de rama en GitHub.
+rotación de credenciales no aplica (no hubo secretos reales); la ruta personal del notebook ya
+fue eliminada y la sección de autor del README ya fue completada (nombre + LinkedIn + GitHub);
+los detalles menores del notebook (#15) se dejan solo documentados por decisión del autor;
+quedan como acción manual: configurar descripción, *topics* y protección de rama en GitHub.

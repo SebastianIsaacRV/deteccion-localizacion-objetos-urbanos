@@ -234,7 +234,9 @@ Raw confusion matrix counts (rows = predicted, columns = true; source:
 
 ## Author
 
-<!-- TODO: full name and professional links (e.g. LinkedIn) -->
+**Sebastián Isaac Vega Robles**
+
+- LinkedIn: [sebastianisaacvr](https://www.linkedin.com/in/sebastianisaacvr)
 - GitHub: [@SebastianIsaacRV](https://github.com/SebastianIsaacRV)
 - Developed as part of the **Neural Networks 2026-1** course.
 
